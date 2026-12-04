@@ -1,0 +1,29 @@
+# Version control, editors, OS, and agent metadata
+.git/
+.github/
+.gitignore
+.gcloudignore
+.vscode/
+.idea/
+.agents/
+.DS_Store
+
+# Docs, tests, and frontend tooling
+*.md
+LICENSE*
+docs/
+tests/
+node_modules/
+cloudbuild.yaml
+
+# Secrets, environment files, and local runtime state
+.env
+.env.*
+*.pem
+*.p12
+*-key.json
+service-account*.json
+storage/app/*
+storage/logs/*
+storage/*.sqlite*
+database/*.sqlite*
