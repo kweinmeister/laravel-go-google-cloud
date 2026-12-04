@@ -1,8 +1,8 @@
 # laravel-go-google-cloud
 
-A reference API built with [Laravel for Go](https://laravel.com/go) (`go.laravel.com`) and the Google Gen AI Go SDK ([`google.golang.org/genai`](https://pkg.go.dev/google.golang.org/genai)) for Cloud Run, PostgreSQL or [AlloyDB Express](https://docs.cloud.google.com/alloydb/docs/express-overview), and Gemini (Go `1.27+`, Apache-2.0).
+An example [Laravel for Go](https://laravel.com/go) (`go.laravel.com`) API on Google Cloud, demonstrating asynchronous Gemini ticket triage with [`google.golang.org/genai`](https://pkg.go.dev/google.golang.org/genai) on Cloud Run and PostgreSQL / [AlloyDB Express](https://docs.cloud.google.com/alloydb/docs/express-overview) (Go `1.27+`, Apache-2.0).
 
-Support ticket triage is the worked example: `POST /api/tickets` stores a ticket as `pending` and enqueues a background job, and a worker calls Gemini to classify it into typed Go enums (`priority`, `category`) with a one-sentence `summary`.
+`POST /api/tickets` stores a ticket as `pending` and enqueues a background job, and a worker calls Gemini to classify it into typed Go enums (`priority`, `category`) with a one-sentence `summary`.
 
 ## Quickstart
 
