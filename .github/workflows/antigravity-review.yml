@@ -10,11 +10,15 @@ name: '🔎 Antigravity PR Review'
   workflow_dispatch:
 
 concurrency:
-  group: '${{ github.workflow }}-${{ github.head_ref || github.ref_name }}'
+  group: '${{ github.workflow }}-${{ github.ref }}'
   cancel-in-progress: true
 
 jobs:
   antigravity-review:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.pull_request.head.repo.fork == false &&
+      github.actor != 'dependabot[bot]')
     runs-on: 'ubuntu-latest'
     timeout-minutes: 20
 
