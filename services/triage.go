@@ -16,7 +16,7 @@ import (
 
 const (
 	maxSummaryLength = 500
-	maxOutputTokens  = 256
+	maxOutputTokens  = 1024
 )
 
 var (
