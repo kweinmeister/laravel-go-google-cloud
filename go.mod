@@ -3,8 +3,8 @@ module app
 go 1.27
 
 require (
-	go.laravel.com v0.3.0
-	google.golang.org/genai v1.82.0
+	go.laravel.com v0.4.0
+	google.golang.org/genai v1.83.0
 )
 
 require (
