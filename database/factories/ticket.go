@@ -11,4 +11,4 @@ var Ticket = factory.New(func(fake *factory.Faker) models.Ticket {
 		Subject: fake.Sentence(),
 		Body:    fake.Paragraph(),
 	}
-}).For("user", User)
+}).For(User)
