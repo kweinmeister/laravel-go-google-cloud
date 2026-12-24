@@ -81,7 +81,7 @@ func TestGuestsCannotViewTickets(t *testing.T) {
 func TestOwnersCanViewTheirTicket(t *testing.T) {
 	client := tests.New(t)
 	owner := client.Create(factories.User)
-	ticket := client.Create(factories.Ticket.For("user", owner))
+	ticket := client.Create(factories.Ticket.For(owner))
 
 	client.ActingAs(&owner).
 		GetJSON(fmt.Sprintf("/api/tickets/%d", ticket.ID)).
